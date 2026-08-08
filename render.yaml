@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: ytdown-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/healthz
+    envVars:
+      - key: PORT
+        value: 8080
+      - key: CORS_ORIGINS
+        value: ""
+      - key: PROXY_LIST
+        value: ""
+      - key: YTDLP_COOKIES_B64
+        value: ""
+      - key: DOWNLOADS_DIR
+        value: /tmp/ytdown-downloads
+      - key: YT_DLP_PATH
+        value: /usr/local/bin/yt-dlp
+      - key: FFMPEG_PATH
+        value: /usr/bin/ffmpeg

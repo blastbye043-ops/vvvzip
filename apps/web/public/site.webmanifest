@@ -1,0 +1,21 @@
+{
+  "name": "YTOUDown - YouTube Video Downloader",
+  "short_name": "YTOUDown",
+  "description": "Fast, clean YouTube video downloader. Pick quality, download instantly.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090f",
+  "theme_color": "#e01f4f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "lang": "en",
+  "dir": "ltr",
+  "orientation": "portrait-primary"
+}

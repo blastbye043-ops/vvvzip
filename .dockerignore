@@ -1,0 +1,7 @@
+**/node_modules
+**/dist
+**/.tsbuildinfo
+.git
+apps/web/dist
+**/.env
+**/.env.local
